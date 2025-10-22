@@ -1,0 +1,66 @@
+name: my_expense_habit_app
+description: "تطبيق لتتبع المصروفات والعوائد اليومية"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # Core
+  equatable: ^2.0.5
+  flutter_bloc: ^8.1.3
+
+  # Firebase
+  firebase_core: ^2.24.0
+  firebase_auth: ^4.16.0
+  cloud_firestore: ^4.15.0
+  google_sign_in: ^6.2.1
+
+  # Local Database
+  hive_flutter: ^1.1.0
+
+  # Charts
+  fl_chart: ^0.65.0
+
+  # Supabase (للمتطلبات)
+  supabase_flutter: ^2.5.0
+
+  # Notifications (اختياري لكن موصى به)
+  # flutter_local_notifications: ^16.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+  # Hive Code Generation
+  build_runner: ^2.4.7
+  hive_generator: ^2.0.1
+
+  # Launcher Icon
+  flutter_launcher_icons: ^0.13.1
+
+# إعدادات الأيقونة
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon/app_icon.png"
+  # adaptive_icon_background: "#84994F"
+  # adaptive_icon_foreground: "assets/icon/app_icon_foreground.png" # اختياري
+
+flutter:
+  uses-material-design: true
+
+  # الملفات المحلية
+  assets:
+    - assets/icon/
+    - assets/icons/
+
+  # الترجمة
+  generate: true

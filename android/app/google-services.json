@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "208816154195",
+    "project_id": "my-expense-habit-app",
+    "storage_bucket": "my-expense-habit-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:208816154195:android:3d9e26e80f7c63e41c08a6",
+        "android_client_info": {
+          "package_name": "com.example.my_expense_habit_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "208816154195-aji6ff3ua2ikfj0ki4t6ek5i59eunt5d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBC76MXidouwNlYL-x0eRtbTZ4UEPmEWJA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "208816154195-aji6ff3ua2ikfj0ki4t6ek5i59eunt5d.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
